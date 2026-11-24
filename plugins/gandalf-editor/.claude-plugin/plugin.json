@@ -1,8 +1,8 @@
 {
   "name": "gandalf-editor",
   "displayName": "Gandalf Editor",
-  "version": "0.3.1",
-  "description": "Short-form video team: a CEO skill coordinates seven specialist subagents (intake, investigator, analyst, screenwriter, editor, QA controller, copywriter). Business context comes from your project instructions.",
+  "version": "0.4.0",
+  "description": "Short-form video team: a CEO skill coordinates eight specialist subagents (intake, investigator, analyst, screenwriter, DOP, editor, QA controller, copywriter). Includes a dop-lighting skill with distilled lighting and cinematography knowledge. Business context comes from your project instructions.",
   "author": {
     "name": "Srdjan Sipka"
   },
@@ -12,13 +12,16 @@
     "tiktok",
     "instagram",
     "short-form",
-    "multi-agent"
+    "multi-agent",
+    "cinematography",
+    "lighting"
   ],
   "agents": [
     "./agents/intake/AGENT.md",
     "./agents/investigator/AGENT.md",
     "./agents/analyst/AGENT.md",
     "./agents/screenwriter/AGENT.md",
+    "./agents/dop/AGENT.md",
     "./agents/editor/AGENT.md",
     "./agents/qa-controller/AGENT.md",
     "./agents/copywriter/AGENT.md"

@@ -1,3 +1,7 @@
 .idea/
 productions/*/footage/
 productions/*/output/
+# Never commit third-party transcripts
+*-transkripti/
+_vtt/
+*.vtt

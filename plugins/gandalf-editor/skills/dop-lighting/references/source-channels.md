@@ -1,0 +1,59 @@
+# Source channels
+
+The references in this skill are distilled, in our own words, from about 1,470 YouTube
+videos (roughly 3.5 million words of transcript) across eight channels. The transcripts
+themselves are not part of this plugin; they are third-party content. This file says what
+each channel is good for and how to search the private local archive when it exists.
+
+## The channels
+
+| Channel | Videos | What it is | Best for | Watch out for |
+|---|---|---|---|---|
+| **Wandering DP** (Patrick O'Sullivan) | 343 | A working commercial DP's podcast, live breakdowns of his own jobs and of films and ads, step-by-step lighting lessons | The core method: the five scene types, which side to light from, dark-side key, negative fill, coverage order, window and night setups, working fast on one-day commercial shoots | Older episodes are long podcast conversations; newer ones (2025–2026) are tighter and diagram-driven |
+| **In Depth Cine** (Gray Kotzé) | 244 | Explainers on cinematography concepts and breakdowns of how specific DPs and directors shoot | Lenses, formats, aspect ratios, shutter, colour, film vs digital, gear concepts, the style of named DPs and directors | Concept overviews, less about hands-on lighting setups |
+| **Cooke Optics** | 194 | Short interviews with feature DPs, lens and format talks, case studies | How named DPs think about lenses, faces, lens character and format; short "lighting tip" clips | Some clips are lens marketing; use the DP's practical points only |
+| **Cinematography Database** (Matt Workman) | 122 | Lighting workshops, commercial lighting breakdowns, previsualisation (Cine Tracer, Unreal Engine), gear and trade-show vlogs | Commercial lighting setups with diagrams, previs workflow, large-source "lighting that makes money" | Many vlogs and software videos with little lighting content |
+| **Film Roundtable** | 52 | Long moderated conversations with DPs, directors, designers and producers | How top DPs (e.g. Prieto, Cronenweth, Messerschmidt, Papamichael, Wolski, Kuras, Walker) collaborate, prep and make choices | Very long (often 1–2 hours); some panels are about directing or producing, not camera |
+| **LiteGear** | 14 | Interviews with DPs and gaffers on big series and features, plus product how-tos | How large productions rig soft LED sources and control them (Mindhunter, Servant, Euphoria, The Mandalorian, Ford v Ferrari) | Several product launch/how-to videos |
+| **Rob Ellis** | 76 | Compact, practical lighting tutorials with small kits | Cinematic interiors with 1–3 lights, practicals, RGB bulbs, low-budget tricks | Smaller scale; ideal for low-budget variants |
+| **Aputure** | 424 | Tutorials, "Cinematography 101" lessons, panels and lighting breakdowns, plus many product videos | Concept tutorials (upstage lighting, contrast ratios, book light, car interiors at night, golden hour), panel talks with gaffers and DPs | Many videos are product launches and promos ("Introduces…"); those were ignored |
+
+## How the references used them
+
+- Scene-type, blocking, coverage, window and night files lean on **Wandering DP**, with
+  **Rob Ellis** and **Aputure** tutorials for small-kit versions.
+- Lens and format files lean on **In Depth Cine** and **Cooke Optics**.
+- DP insights and film looks lean on **In Depth Cine**, **Cooke Optics**, **Film
+  Roundtable**, **LiteGear** interviews and Wandering DP's film breakdowns.
+- Gear files describe practical use from tutorials and gaffer interviews, not marketing.
+
+## Searching the local archive
+
+Only some machines have the archive. Default location:
+`~/Desktop/12 Beba/07_Podcast_Transkripti/YouTube/`, overridable with the
+`DOP_TRANSCRIPTS_DIR` environment variable.
+
+Layout: one folder per channel named `<Channel> - transkripti/`, one `.txt` per video
+(line 1 title, line 2 channel · date · duration, line 3 URL, then the transcript), and a
+`_SPISAK.md` index per folder with date, duration, word count and link. The `_vtt/` folder
+holds raw caption files and is skipped.
+
+Run the search from the `dop-lighting` skill folder:
+
+```
+python3 scripts/search_transcripts.py "negative fill"              # any term, ranked by hits
+python3 scripts/search_transcripts.py "car" "night" --all          # every term must appear
+python3 scripts/search_transcripts.py moonlight --channel "Wandering DP" --limit 5
+python3 scripts/search_transcripts.py "Deakins" --titles-only      # match titles only
+python3 scripts/search_transcripts.py "book light" --snippets 4 --width 300
+```
+
+Output per video: title, channel, date, duration, hit count, URL and short snippets.
+Exit codes: 0 results, 1 no matches, 2 archive not found (then rely on these references).
+
+Search tips:
+- Transcripts are auto-generated captions: search for spoken phrases ("bounce it", "neg
+  fill", "the dark side"), and try spelling variants (e.g. "negative fill" and "neg").
+- Narrow with `--channel` first (Wandering DP for setups, In Depth Cine for concepts).
+- Read the matching transcript around the snippet for detail, then answer in your own
+  words; give the title and URL if the user wants to watch it.
