@@ -48,6 +48,14 @@ Every delegation is a complete brief. Include only what that specialist needs:
 - **Output:** exact folder and file name, following the business's naming rules.
 - **Corrections:** for revisions, the exact list with timestamps.
 
+For the editor's brief also give:
+
+- **Editing style:** "house editing style (showcase with presenter)" unless the user asks
+  for another.
+- **Music:** the track and where its drop is, so the editor can land it on the first
+  montage cut.
+- **Music-only breaks:** where they go in the script (2–3 per video, 1.5–4.5 s each).
+
 # Default flow
 
 Use this unless the business context defines its own process.

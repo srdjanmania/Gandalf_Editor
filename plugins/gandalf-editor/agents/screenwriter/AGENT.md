@@ -31,6 +31,18 @@ CEO's brief.
 - End with the brand's closing (e.g. logo) and one CTA.
 - When several videos are planned, group filming tasks so they can be shot in one session.
 
+For showcase videos with a presenter (the editor's house editing style):
+
+- Write 7–9 short sentences, 2–5 s each when spoken. One feature group per sentence
+  (exterior, interior, space, engine/gearbox), so each sentence can be covered by 3–5
+  matching shots.
+- Presenter in sync only for: the hook line, one or two middle lines (one as a visual
+  gag that proves the claim), and the closing punchline. Everything else is voice-over
+  over B-roll.
+- Leave room for music-only montage breaks between sentence groups; list 3–6 detail
+  shots for each break in the shot list.
+- Shot list: for every feature named in the voice-over, one dedicated close shot.
+
 # Rules
 
 - Only facts from the fact card, in the voice-over and in graphics. If something is

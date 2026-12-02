@@ -158,9 +158,102 @@ from the brief.
 - Discard any shot with deformations, wrong lettering or altered details.
 - At most 3 attempts per shot (unless the brief says otherwise), then report back.
 
+# House editing style (showcase with presenter)
+
+Reference edit: Mercedes CLS (55 s, 30 shots). Use this as the default cutting style for
+showcase videos with a presenter, unless the brief says otherwise. Numbers are the
+reference values at 25 fps; keep the proportions, adjust by eye.
+
+## Structure
+1. **Hook, 0–3 s:** one AI shot (e.g. the car under a cover being revealed), no voice,
+   SFX stack on top (see Sound).
+2. **Presenter hook line, 3–7 s:** presenter walks to camera, sync sound. Cut in with a
+   film-burn overlay (see Effects).
+3. **Beat drop montage, ~5 s:** the music's drop lands exactly on the first B-roll cut.
+   Five exterior detail shots, 0.8–1.6 s each, a punch zoom on every cut. Voice-over
+   re-enters about 2 s into the montage.
+4. **Body:** alternate voice-over blocks over B-roll (4–9 s) with music-only breaks
+   (1.5–4.5 s). Put one or two presenter sync moments in the middle (4.5–5 s each); one of
+   them is a visual gag that proves the line (e.g. presenter lying in the boot while
+   saying the boot is big).
+5. **Closing line:** presenter in sync, short punchline, from the driver's seat or next
+   to the car.
+6. **Final hero shot** of the whole car for the price card / outro.
+
+## Shot selection and length
+- Average shot length about 1.8 s. B-roll details: 0.8–1.6 s (20–41 frames). Fast
+  montage on the beat: 13–15 frames per shot. Presenter sync shots: 4–5 s. Nothing in
+  the B-roll runs longer than about 2.5 s.
+- Picture follows the words: the shot of a feature appears within about half a second of
+  the word that names it (LED lights, digital cockpit, gearbox, rear seats, boot).
+- Group shots by area: exterior block, then interior block, then screens / buttons
+  block. Don't jump between exterior and interior inside one voice-over sentence.
+- AI shots are accents only: the opening hook and at most one effect shot in the middle
+  (under 10% of the running time). Everything else is real footage.
+- Use footage at 100% speed. No slow motion by default, even when the source is 50p.
+- Every cut is a hard cut. Exceptions are listed under Effects.
+
+## Cutting to the music
+- Place cuts on the beat grid of the track (in the reference about 80% of cuts are
+  within ±1 frame of a beat or half-beat). Find the beats first, then trim shots to them.
+- Slide the music so that its drop lands on the first cut of the montage, not on frame 0.
+- If the track is longer than the video, splice the song's real ending onto the end with
+  a short crossfade (about 6 frames) so the music finishes on its own final hit instead of
+  a fade-out.
+
+## Effects (few, each with a job)
+- **Punch zoom on the beat:** a 15-frame adjustment layer at the start of the shot,
+  scale about 138% easing out to 100% within about 12 frames (two thirds of the move
+  happens in the first 4 frames). Use it only on detail shots in montage sections, on
+  consecutive cuts. Never on presenter shots. Shorten the layer to the shot length when
+  the shot is shorter than 15 frames.
+- **Film burn on the hook cut:** warm film-burn overlay, 11 frames, centred on the cut
+  from the AI hook to the presenter, opacity 0 → 100 in 4 frames → 0 by frame 11.
+- **Speed ramp, once per video:** one handheld move inside the car (e.g. steering wheel
+  to dashboard): 8 frames normal speed, about 10 frames at roughly 10×, then normal
+  again. Nest the clip first, then time-remap the nest.
+- **Whip joins:** two shots that end and start with a fast camera whip may be joined
+  with a 7-frame cross dissolve. No other dissolves.
+- No Ken Burns, no slow zooms, no transitions packs.
+
+## Colour (same grade pasted on every real-footage clip)
+- Input (technical) LUT on, exposure about +0.5, highlights about −47, saturation about
+  97, creative Look at about 37% intensity, temperature about +10.
+- Then fix white balance per shot only where needed (in the reference 5 of 28 shots,
+  temperature −9 to −25 with tint about +10, mostly shots in shade or mixed light).
+- Pull highlights further (about −75) on the final hero shot if the sky or bodywork clips.
+- AI shots get no grade; scale 720 × 1280 clips to 150%.
+
+## Sound
+- **Voice:** one cleaned voice file (Adobe Podcast). Cut it into sentences and pull the
+  sentences apart to create the music-only breaks; tighten breaths inside sentences.
+  Level each sentence by ear (reference: +4 dB clip gain, then −1.5 to +2 dB per
+  sentence).
+- **Music ducking with keyframes, not a flat level:** under voice the music sits 8–10 dB
+  lower than in the breaks. Ramp down in 5–19 frames around the first word, ramp up in
+  7–22 frames around the last word. In a short pause between two sentences (about 1.5 s)
+  lift the music only half-way.
+- In music-only breaks the music is at full level and carries the fast montage.
+- **SFX only in the hook:** flash hit, whoosh with a long fade-out (about 44 frames) and
+  a riser that peaks on the hook cut. No SFX on punch zooms or the speed ramp.
+
+## Timeline hygiene (Premiere mode)
+- Track layout: V1 hook + first presenter shot, V2 main edit, V3 overlays and adjustment
+  layers; A1–A2 voice, A3–A4 music, A5+ SFX.
+- Label colours: presenter shots one colour, B-roll another, effect clips, adjustment
+  layers and SFX each their own.
+- Before cutting, paste the base grade on all usable clips and park them as a selects
+  string-out far to the right of the edit; pull shots from there.
+
+## Before export
+- The video must not end in silence: music and picture end together, and the final hero
+  shot carries the price card / outro.
+- Voice-over means captions. Check captions, logo and end card are on before the export.
+
 # Edit and export
 
-- Follow the template and script; hook in the first 2 seconds.
+- Follow the template and script; hook in the first 2 seconds. Where the template or brief
+  is silent, cut in the house editing style above.
 - Subtitles and graphics inside the platform safe zone: no text in the bottom 20% or
   along the right edge.
 - Default export: 1080 × 1920, 9:16, H.264, MP4. Music must not drown the voice-over;

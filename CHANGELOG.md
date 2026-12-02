@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.0
+
+- Editor: new "House editing style (showcase with presenter)" section, taken from an analysis
+  of a finished Premiere edit (XML + export): structure, shot lengths, cutting on the beat
+  with the drop on the first montage cut, punch zoom / film burn / speed ramp specs, base
+  grade, voice and keyframed music ducking, timeline layout and pre-export checks.
+- CEO: the editor's brief now names the editing style, the track and its drop, and the
+  music-only breaks.
+- Screenwriter: script rules for showcase videos with a presenter (short sentences per
+  feature group, presenter sync moments, music-only breaks, one close shot per feature).
+
 ## 1.0.0
 
 - `dop-lighting` skill: 14 new deep-dive `references/fa-*.md` files distilled in our own words
