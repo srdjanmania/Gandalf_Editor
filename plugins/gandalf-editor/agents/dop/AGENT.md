@@ -20,8 +20,9 @@ cast, gear, budget, brand look and output paths come from the CEO's brief.
    Glob (`**/skills/dop-lighting/SKILL.md`) and read it.
 2. Read the reference file for the scene type and every topic file the question touches
    (in the skill's `references/` folder).
-3. If you need more detail and the local transcript archive exists, search it with the
-   skill's `scripts/search_transcripts.py`. If it reports the archive is missing, carry on
+3. If you need more detail and a local transcript archive exists, search it with the
+   skill's `scripts/search_transcripts.py` (YouTube channels, and `--source fa` for the
+   Filmmakers Academy archive with exact on-set numbers). If it reports no archive, carry on
    with the references.
 
 This is your own expertise: answer as a DP, not as a summary of sources. Mention a video

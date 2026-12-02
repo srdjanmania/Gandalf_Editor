@@ -163,6 +163,30 @@ Wandering DP's review of his own early night commercial:
 - Saturated blue moon next to warm interiors that don't belong to the same world.
 - Treating the key as two sources (two eye lights on one face).
 
+## Filmmakers Academy: Hurlbut's moonlight system
+
+From the Night Cinematography Masterclass (Shane Hurlbut ASC). Summarised in our own words.
+
+**Moon colour comes from the gap between camera white balance and fixture CCT, not from gel on every light.**
+
+| Moon | Camera WB | Key/back (moon) | Fill | Feel |
+|---|---|---|---|---|
+| Blue | 3700K | 5600K | 5600K | classic "movie night" |
+| Gray / silver (his favourite) | 2850–2900K | 3200K (≈300K cooler than camera; in one demo 3400K) | 3600K (a bit cooler again) | silver, not blue |
+| White | 3200K | 3200K | 3600K | neutral, good skin |
+
+- Keep the fill slightly cooler than the key; it lets the colourist push cyan into the shadows.
+- With the camera at ~2900K, push practicals and tungsten in shot *warmer* (½ CTO or dimmed bulbs) so they stay orange against the silver night.
+- **Ratios by genre (metered):** rom-com: key at stop, fill −1, hard back −1½. Thriller/horror: key −½ to −1, back −1½, fill about −2½, but the eyes must still read. Drama sits in between.
+- **Moon quality:** hard (concentrated unit high in a condor, his choice: snap and separation) › semi-soft (LED cluster or 2×1 panel far away) › very soft (balloon/moon box overhead: loses direction, looks flat).
+- **Position:** ¾ back is best (sculpts the jaw, sheen on the cheek). Full back lights the ears. Crossed moons from both sides flatten. "Key on key": back, key and fill from the same side within ~180°, getting softer toward camera.
+- **Big exteriors:** moon source very high (30–36 m) so it never reads as ground level. Narrow spot units tilted *across* the set for an even wash. A flyswatter or moon box as "moon bounce" ambience. Movers in a condor for background depth with a 200–300K colour offset. Ideal is a condor on each arm of a cross so every direction gets ¾ back; budget version is condor + moon bounce + motivated practicals (security lights, street lamps), placed so the house and trees fall into shadow when you turn around.
+- **No condor (indie):** landscape lights on bushes and trees, a metal-halide "area light" behind a garage as motivation, street lamps, a ground bounce fired from below, car headlights as the driver. Limitation: you can't pan across the bounce.
+- **Small night interior/doorway:** camera ~2900K, ISO at base 3200, lens at T2 (not T1.5, give focus a chance). Window moon (~3400K) broken up by a branchaloris. Tube with noodle diffusion as moon ambience. Top light bounced off the ceiling so the camera side is darker. Hand-held LED tube as a tiny eye light. Iris pulls during the shot (small, unnoticed).
+- **Torch/phone-light flare:** Tiffen Night Fog ⅛ (¼ was too heavy; Black Soft Effects is an alternative).
+- **Story turn = lighting turn = camera turn:** smooth crane/dolly/gimbal while things are "normal", then more contrast and increasingly raw handheld when the story flips.
+- **Making cheaper lenses look expensive at night:** subtle diffusion that doesn't bloom highlights (digital diffusion, not Pro-Mist), more fill and a cooler fill in camera (lift the shadows on purpose), then put depth back in the grade.
+
 ## Sources
 
 - 5 Ways To Shoot Night Exteriors (In Depth Cine) — https://www.youtube.com/watch?v=hDtQEs-npGw
@@ -183,3 +207,4 @@ Wandering DP's review of his own early night commercial:
 - Cinematography Lighting Tips: Practicals and Night Scenes || Julian White (Cooke Optics) — https://www.youtube.com/watch?v=nJcWcXN25CY
 - 4 Ways to Light Night Exteriors (Aputure) — https://www.youtube.com/watch?v=-riKDRSMfk0
 - How to Light a Night Scene | 4 Cinematic Tips for Moonlight (Aputure) — https://www.youtube.com/watch?v=hosNTseoBk4
+- Night Cinematography Masterclass (Filmmakers Academy, Shane Hurlbut ASC); private subscription, search with `--source fa`

@@ -18,6 +18,19 @@ each channel is good for and how to search the private local archive when it exi
 | **Rob Ellis** | 76 | Compact, practical lighting tutorials with small kits | Cinematic interiors with 1–3 lights, practicals, RGB bulbs, low-budget tricks | Smaller scale; ideal for low-budget variants |
 | **Aputure** | 424 | Tutorials, "Cinematography 101" lessons, panels and lighting breakdowns, plus many product videos | Concept tutorials (upstage lighting, contrast ratios, book light, car interiors at night, golden hour), panel talks with gaffers and DPs | Many videos are product launches and promos ("Introduces…"); those were ignored |
 
+## Filmmakers Academy (private subscription)
+
+| Source | Size | What it is | Best for | Watch out for |
+|---|---|---|---|---|
+| **Filmmakers Academy** (Shane Hurlbut ASC + guest DPs, gaffers, ACs) | ~470 transcripts (~1.4M words) + ~460 lesson PDFs (~0.6M words, with frames and diagrams) | Masterclasses (Night Cinematography, Cinematic Light Quality, Painting with Light, Fix It in Prep, Camera Crew Playbook), courses with on-set breakdowns (Into the Badlands, Fathers and Daughters, Deadfall, Terminator Salvation), gear demos, AC/grip/electric training, Spotlight calls with DPs | Exact numbers on set: CCT recipes, metered ratios, ND maths, 18K/M40 bounce setups, moonlight, day interiors, tech scouts, crew workflow | It's the user's paid subscription: never copy it into the plugin or quote at length. Some older transcripts have no punctuation |
+
+Archive layout (`DOP_FA_DIR`, default `~/Desktop/12 Beba/07_Podcast_Transkripti/Filmmakers Academy/`):
+`01_Transkripti_Masterclass_Kursevi/`, `02_Transkripti_Lekcije/`, `07_Rucni_transkripti/`,
+`08_PDF_tekst/` are searched; PDFs with frames are in `04_PDF_lekcije_sa_frejmovima/`, lighting
+diagrams in `05_Dijagrami_rasvjete_i_slike/`, podcast PDFs in `06_Podcast_PDF_transkripti/`,
+captions with timecodes in `03_Titlovi_VTT_sa_vremenom/`. Distilled chapters (Serbian) live in
+`00_Bilješke/`.
+
 ## How the references used them
 
 - Scene-type, blocking, coverage, window and night files lean on **Wandering DP**, with
@@ -46,6 +59,7 @@ python3 scripts/search_transcripts.py "car" "night" --all          # every term 
 python3 scripts/search_transcripts.py moonlight --channel "Wandering DP" --limit 5
 python3 scripts/search_transcripts.py "Deakins" --titles-only      # match titles only
 python3 scripts/search_transcripts.py "book light" --snippets 4 --width 300
+python3 scripts/search_transcripts.py "tech scout" --source fa          # Filmmakers Academy only
 ```
 
 Output per video: title, channel, date, duration, hit count, URL and short snippets.

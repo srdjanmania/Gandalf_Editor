@@ -178,6 +178,76 @@ add separation.
 - A front-lit view out the window: everything inside must climb a stop or more to match.
 - Inside backlight on the same side as the key: light, then darker, then flat.
 
+## Filmmakers Academy: Hurlbut's day-interior method
+
+Summarised in our own words from Shane Hurlbut ASC lessons (How to Light Day Interiors 1–4, Day
+Interiors Vol II, Into the Badlands day interiors, Fathers and Daughters, Crazy/Beautiful,
+Lighting Day Interior with No Lights, HDRX for available light, Hollywood-style with lights).
+Search the archive with `--source fa` for detail.
+
+**Core rule: light from the window, not from inside the room.** Every unit you put inside needs
+flags, honeycombs and siders to stop it hitting walls; outside, the window frame does that job
+for free. He only adds an inside source (a flat LED panel tight against the wall, lying flat, not
+aimed at the actor) to "extend" a window that's too small.
+
+**Sun path even for interiors.** Schedule the big multi-room shots for when direct sun is *not*
+on your windows (e.g. sun on the other side of the house 1–4 pm), so the only sun in the room
+is the one you make. A 3–4 hour scene can't rely on available light; consistency beats beauty
+that changes every ten minutes.
+
+**The recipe (soft base + hard shaft + texture):**
+- Soft key: M40s/M90s (or 18Ks) pounded into a 12×12/12×20 white or Ultra Bounce outside,
+  coming through sheers (sheers glow, so the room doesn't look lit).
+- Hard shaft: a 4K–18K Fresnel through a gap in the curtains or a different window. Raise it
+  until the shaft doesn't cross the face or burn the far room. Charlie bars (luan strips taped
+  to the glass) break it into bars.
+- Smoke (DF-50 type diffusion fogger) so shafts read and shadows go "velvet" rather than
+  empty black. Getting smoke consistent takes time; plan for it.
+- Shelf (2×6 or 12× solid above the window) to kill stray sun on the glass or top panes.
+- Flags/toppers inside to take light off foreground objects that steal the eye (a lamp, a
+  counter); keep checking the flag isn't in frame at every dolly mark.
+
+**Colour separation:** warm shafts (½ or ¾ CTS, he prefers CTS's straw/yellow over orange
+CTO) against a cooler soft base (¼ blue, ⅛ minus green to kill metal-halide magenta) with the
+camera at about 4000–4700K. Practicals with photofloods (211/212/213) dimmed way down go
+amber. "Snowy/cold outside" = push the window colder and the practicals warmer.
+- Early morning: sun just over the horizon, shadows go **cyan/green**; twilight goes purple.
+  Keep the sun low and horizontal so overheads and wides still have contrast.
+- Midday: sun high (18Ks on 18 ft Long John Silver stands), white 5600K light on 5600K camera.
+- Late afternoon on stage: 18K with full + ½ CTS (~2400K) on a 5600K camera = rich gold;
+  sky ambience from HMIs with ½ blue bounced into 12×12s over the windows (~8000–10000K);
+  Kino Celebs bounced into the ceiling for detail in the shadows.
+
+**Real numbers he metered (day interior, happy scene, ISO 320 at 23.98, lens at T2.8):**
+shafts f/5.6½ (2½ stops over), soft key f/2.8½ (½ over), dark side f/0.7 → that's
+5 stops; a circle bounce lifted the fill a stop to a 4-stop ratio for a warmer moment. On false
+colour he wants skin at 45–55 (up to 55–65) IRE for a bright day interior, background not
+clipping. On the Dragon he rated 320–500 when there was enough light: it held highlights better
+than 800.
+
+**Close-ups:** start from whatever lit the wide and "manicure" it. Move diffusion (½ soft frost)
+right to the edge of frame: the closer the diffusion is to the face, the softer it gets (2–4×).
+Lower the camera until the source shows in the eyes (an eye light lost to eyelashes means the
+lens is too high). Use wardrobe as a bounce (a white T-shirt filled the partner's face in
+the kiss). Topper on a ceiling-height pancake with ¼ plus green if the source reads magenta.
+In hindsight he often says the face was a stop or more too bright; err darker.
+
+**Available light only (no lamps):** neg fill first (cheap black tablecloth taped up), then
+mirror boards to bounce real sun in as a hard cut (double-bounce via a second mirror if the
+angle is wrong). Mirrors add green (he metered 1.4 magenta needed): put ¼ minus green on the
+mirror, which becomes ½ because light passes twice. Hold mirrors with Cardellinis (wind!).
+Sun through window measured f/32 vs room f/16 at ISO 800: 2 stops is fine, but a white couch
+in the sun was 4½ over. RED HDRX (2–3 stops, no more) can hold the sky, but flickers with dimmed
+tungsten/non-flicker-free HMI and strobes on movement. His verdict after 35–40 minutes chasing
+moving sun: one 4K/18K Fresnel through the window would have been faster and consistent.
+**Hollywood-style version:** 4K Fresnel (not a PAR: one clean shadow), sider + hard topper
+(far from the lamp) so the source can't be seen through the curtain, double net on the hot
+part of the curtain.
+
+**Keep the look consistent:** write a "look book" per episode: every scene's time of day, light
+description, camera CCT, LUT, ISO and fixture plot. Pickups and second units match from it;
+when notes were skipped, matching cost hours in the DI.
+
 ## Sources
 
 - Your Window Light Is Killing the Depth (Wandering DP) — https://www.youtube.com/watch?v=HDrK-8LD6WY

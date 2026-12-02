@@ -172,6 +172,50 @@ the sun, give that person an overhead + neg, and put the hero on the good side.
 - Ignoring surroundings (glass, white walls, sand) that add a second source.
 - Leaving shadows to creep through a background mid-coverage.
 
+## Filmmakers Academy: Hurlbut's day-exterior method
+
+From Shane Hurlbut ASC lessons (Recreating the Sun, Change the Direction of the Sun for
+Close-Ups, Shape High Sun with Artificial Light, Negative Fill, Available Light for Interviews,
+Walk and Talks, Into the Badlands day exteriors, Coors Light and Crazy/Beautiful). Our wording.
+
+- **Sun-to-shade ratio is about 2½ stops** (he metered f/11½ sun vs f/5.6 shade, and builds
+  his day-exterior fills to that). Match the meter and the light matches.
+- **Plan the sun first:** a sun app (he rates Sunpath/Sun Scout/Helios for accuracy over Sun
+  Seeker) plus a physical compass and inclinometer. Work with the AD so each direction is shot
+  when the sun is ¾ back. Leave room in the schedule: agencies and wardrobe changes eat the light.
+- **High noon on women's close-ups = "skull eyes".** Fix: overhead light grid or silk.
+  Under trees, his key grip strung two 20×40s and a 20×20 into the canopy on webbing and
+  pulleys, then walking 4×4 negative flags and circle bounces moved with the dueling MoVIs.
+- **Always carry the firepower to replace the sun** (2–3 each of 18K, M90, M40). When clouds
+  come: fly a 12×20 to match the overcast wide, or bring an 18K close enough to hit the same
+  stop as the sun (≈13 ft, a bit past half spot to match f/11½). Read sun CCT with a colour
+  meter (he got ~5570K; HMIs 5500–5650K, new globes run bluer, M-series a touch cooler than the
+  18K → ⅛ CTS to match).
+- **18K Fresnel into a 12× bounce beats two M40 PARs:** the Fresnel fills the whole bounce
+  (soft, creamy). PARs spotted to match level get harder and lose the ratio. CRI 98 vs 97.
+- **Replace the direction of the sun for a close-up:** kill the existing sun with a 12×12
+  half grid overhead, then mirror board → silver reflector placed high = a cheated ¾ backlight,
+  circle bounce (bead board / foam) for the eye light, a 2×3 solid as foreground topper and lens
+  flag. Or the "Hollywood" version: grid overhead + M40 as backlight high on a ladder, dimmed
+  HMIs go bluer (use that on purpose for a cool fill).
+- **Negative fill outdoors:** 12×12 solids flown and tied off, plus solids laid on the ground
+  out of frame to stop deck/ground bounce. Creates the downside to camera ("we're under the
+  trees").
+- **Interviews on no budget:** two 42" silver reflectors (hard side) high, each through a 4×4
+  half grid (or 8× grid cloth draped on C-stands), an Ultra Bounce black side as neg fill, double
+  net on the sun spilling on the hair.
+- **Walk and talk:** time it so the sun crests behind the trees and backlights them as they walk;
+  circle bounce walking with them; always shoot a wide to cut back to.
+- **Recreating sun over a big area (Coors):** one 18K per zone (background, mid, foreground) on
+  Long John Silvers with ¾ CTS, divided by 4×4 floppies so each only hits its zone. Otherwise you
+  get multiple shadows and everything goes front-lit and flat.
+- **Xenon (7K)** gives the hardest, most sun-like shadow and a punchy backlight (a hard doughnut,
+  dangerous heat). The 18K is close; the 12×20 full grid fly swatter softens noon from above.
+- **Day exterior on a stage or in a big hall:** light must come from everywhere. Rows of daylight
+  fluorescent boxes overhead with duvetyne strips as egg crate (long slender "alley light"),
+  18Ks raking walls with big toppers for sun, 8×8/12×12 bounces for floor/building bounce,
+  practicals in windows, fire effects. One or two lights will fail.
+
 ## Sources
 
 - The Sun Sandwich - The Cinematographer's BLT (Wandering DP) — https://www.youtube.com/watch?v=d_9lBM4GXAo

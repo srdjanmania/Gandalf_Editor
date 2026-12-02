@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.0.0
+
+- `dop-lighting` skill: 14 new deep-dive `references/fa-*.md` files distilled in our own words
+  from the full Filmmakers Academy library (682 lessons, masterclasses, interviews and PDFs),
+  organised by on-set situation: night exteriors and moonlight, practicals and effects, lighting
+  fundamentals and fixtures, lenses and filters, camera movement, blocking and coverage,
+  exposure and monitoring, AC and focus, grip and power, DP workflow, DP interviews, shooting
+  film, and set techniques. Plus `location-scouting-and-tech-scout.md`.
+- SKILL.md: new "On-set questions: which deep-dive file to open" index, and notes for 50 Hz /
+  230-400 V countries (flicker-safe shutter angles, power conversion).
+- Day interior, day exterior and night/moonlight references extended; gray-moonlight colour
+  recipe corrected (camera ~2900K, key/back 3200K, fill 3600K).
+- `search_transcripts.py`: second optional archive (`DOP_FA_DIR`) and `--source yt|fa`.
+- DOP agent points to the new references.
+
 ## 0.4.0
 
 - New `dop` agent (Director of Photography): lighting plans with top-down plots and

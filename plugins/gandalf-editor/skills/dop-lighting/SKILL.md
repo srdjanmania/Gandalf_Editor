@@ -92,6 +92,31 @@ control, more crew), and say what the extra money actually buys.
   ratio, colour of key and ambience, time of day, haze, lens and height) and repeat the
   same description in every prompt so shots match.
 
+# On-set questions: which deep-dive file to open
+
+The `fa-*.md` references are long situation-by-situation notes (Filmmakers Academy, all 682 items
+read). Open only the one that matches the question, and search inside it by keyword.
+
+| Question on set | Open |
+|---|---|
+| "I just walked into the room/location, what first?" | location-scouting-and-tech-scout.md, fa-set-techniques-misc.md (360 scout) |
+| Sun too strong / day exterior / changing sun | day-exterior-sun-and-bounce.md, fa-dp-workflow-productions.md (overheads, 18K + 12x20) |
+| Window too hot / day interior | day-interior-window-light.md, fa-set-techniques-misc.md Part 4 (ND gel + LED "L"), fa-dp-workflow-productions.md (scrim then ND) |
+| Night exterior, moonlight, dusk, street lights | fa-night-exteriors-moonlight.md |
+| Practicals, lamps, fire, TV, headlights, rain, small night rooms | fa-practicals-effects-interiors.md |
+| Key/fill/back placement, ratio for the mood, softness, gels, haze, which fixture | fa-lighting-fundamentals-fixtures.md |
+| Which lens, focal length for a face, diffusion filter strength, ND | fa-lenses-filters.md |
+| Should the camera move, dolly/Steadicam/gimbal/camera car | fa-camera-movement-rigs.md |
+| Shot list, blocking, coverage, matching overs, 180 line, multi-cam | fa-blocking-coverage.md |
+| Exposure targets (IRE), false color, LUT/monitor, ND IR, camera test | fa-exposure-monitoring-camera.md |
+| AC, focus, camera prep day | fa-camera-assistant-focus-prep.md |
+| Generator, power, condor, flags, wind | fa-grip-rigging-power.md (US values; convert for 230/400 V, 50 Hz) |
+| How other DPs solved it (Sher, Coelho, Robbins, Soffer...) | fa-spotlight-interviews.md |
+| Shooting on film | fa-shooting-film-kodak.md |
+
+Local rules for Bosnia/Europe: mains 50 Hz, so 144/135 degree shutters do not cure flicker; use
+180 or 172.8 degree at 25 fps and test. Power is 230/400 V.
+
 # Reference files
 
 Read the scene file plus any topic files the question touches before answering.
@@ -119,7 +144,21 @@ Read the scene file plus any topic files the question touches before answering.
 | `references/set-efficiency-scheduling-and-working-with-director-gaffer.md` | Running a set, prep, scheduling |
 | `references/dp-insights-by-cinematographer.md` | How specific DPs think (Deakins and others) |
 | `references/film-looks-reference.md` | Films and ads to study, and what to take from each |
-| `references/source-channels.md` | The source channels and how to search the archive |
+| `references/fa-night-exteriors-moonlight.md` | Deep dive (Filmmakers Academy): moon colour recipes, metered ratios, big night exteriors, dusk/dawn extension, street lights, car chases |
+| `references/fa-practicals-effects-interiors.md` | Deep dive (Filmmakers Academy): practicals, fire/TV/headlight/police/rain gags, bounce and diffusion materials, small and night interiors, book light, top light |
+| `references/fa-lenses-filters.md` | Deep dive (Filmmakers Academy): focal length and emotion, camera height, working stops, lens character and tests, bokeh, breathing, glass diffusion strengths per focal length, ND and matte box |
+| `references/fa-camera-movement-rigs.md` | Deep dive (Filmmakers Academy): motivated movement (push-in, pull-away, crane reveal), dolly, handheld, gimbal and Ronin 4D, camera car and arm car planning, drones vs helicopter, safety |
+| `references/fa-blocking-coverage.md` | Deep dive (Filmmakers Academy): keyframe-first shot lists and schematics, block then lens then light, matching overs, key opposite camera, 180 line, multi-camera staging, oners |
+| `references/fa-grip-rigging-power.md` | Deep dive (Filmmakers Academy): generators and distro (US values, Europe note), cable discipline, condor weight and wind, overheads, C-stands and flags |
+| `references/fa-camera-assistant-focus-prep.md` | Deep dive (Filmmakers Academy): camera prep day, lens charting and FIZ mapping, focus puller placement, ND for focus, wireless lag, DP-AC-DIT communication |
+| `references/fa-exposure-monitoring-camera.md` | Deep dive (Filmmakers Academy): thick-negative exposure, false-color IRE targets per look, ND and IR pollution, monitor calibration and LUTs, RED/Sony/Canon traps, shooting film |
+| `references/fa-spotlight-interviews.md` | Deep dive (Filmmakers Academy): techniques from DP interviews: show LUT, lighting the space not the face, CCT vs RGB, dark skin and polarizers, 360 LED sets, FX3 low-budget feature, underwater, match cuts, subtraction in overlit rooms |
+| `references/fa-lighting-fundamentals-fixtures.md` | Deep dive (Filmmakers Academy): key/fill/back placement, fill ratio by genre, source size and softness, colour contrast and gels, haze, fixture choice |
+| `references/fa-dp-workflow-productions.md` | Deep dive (Filmmakers Academy): director-DP collaboration, scouts and sun path, schematics, shooting order, controlling day exteriors, coverage designed for emotion |
+| `references/fa-set-techniques-misc.md` | Deep dive (Filmmakers Academy): 360-camera scouting, car and blue/green screen work, Tiffen diffusion filters, cold weather, 360 dolly at night, URSA 12K test |
+| `references/fa-shooting-film-kodak.md` | Shooting motion picture film: EI and filter maths, exposure toward dense, gray card for the lab, push/pull/bleach bypass, storage and shipping |
+| `references/location-scouting-and-tech-scout.md` | Walking into a location, recce/director/tech scout, ND and shelf maths, scouting kit |
+| `references/source-channels.md` | The source channels (YouTube + Filmmakers Academy) and how to search the archives |
 
 # Deeper detail: the local transcript archive
 
@@ -131,6 +170,16 @@ python3 scripts/search_transcripts.py "negative fill" --limit 5
 python3 scripts/search_transcripts.py "bar scene" "back" --all --channel "Wandering DP"
 ```
 
-The archive path comes from `DOP_TRANSCRIPTS_DIR`. If the script says the archive is not
+A second private archive holds the user's **Filmmakers Academy** subscription material (Shane
+Hurlbut ASC and guest DPs): ~470 lesson and masterclass transcripts, text extracted from ~460
+lesson PDFs and podcast PDFs, plus manual transcripts. Search it with `--source fa`:
+
+```
+python3 scripts/search_transcripts.py "tech scout" --source fa
+python3 scripts/search_transcripts.py "moonlight" "2900" --all --source fa
+```
+
+Archive paths come from `DOP_TRANSCRIPTS_DIR` (YouTube) and `DOP_FA_DIR` (Filmmakers Academy). If the script says the archive is not
 found (exit code 2), it simply isn't on this machine: answer from the references. Never
-copy long passages from transcripts; summarise in your own words.
+copy long passages from transcripts; summarise in your own words. The Filmmakers Academy
+material is a private subscription: use it to inform answers, never reproduce it.
