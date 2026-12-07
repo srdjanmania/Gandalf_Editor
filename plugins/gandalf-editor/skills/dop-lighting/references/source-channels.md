@@ -60,6 +60,7 @@ python3 scripts/search_transcripts.py moonlight --channel "Wandering DP" --limit
 python3 scripts/search_transcripts.py "Deakins" --titles-only      # match titles only
 python3 scripts/search_transcripts.py "book light" --snippets 4 --width 300
 python3 scripts/search_transcripts.py "tech scout" --source fa          # Filmmakers Academy only
+python3 scripts/search_transcripts.py "practicals" --source wdp         # Wandering DP members only
 ```
 
 Output per video: title, channel, date, duration, hit count, URL and short snippets.
@@ -71,3 +72,14 @@ Search tips:
 - Narrow with `--channel` first (Wandering DP for setups, In Depth Cine for concepts).
 - Read the matching transcript around the snippet for detail, then answer in your own
   words; give the title and URL if the user wants to watch it.
+
+## Wandering DP members material (private membership)
+
+The user's paid Wandering DP (Patrick O'Sullivan) membership: 67 members-only YouTube lessons
+(The Roadmap #1-#47, the numbered Basics and Classics scenario lessons, the Basics framework
+episodes, and the vehicle-scene episode) and 142 "Visual Companion" PDFs, one per podcast
+episode, each a real job with frames, plots, fixture lists and stops. All of it was read in full
+and distilled into the `wdp-*.md` references. Default location
+`~/Desktop/12 Beba/08_Cinematography_Sile/` (`Wandering DP YT/` transcripts with the usual
+header, `Wandering DP PDF/_txt/` PDF text, title = file name), override with `DOP_WDP_DIR`.
+Search with `--source wdp`. Private material: summarise, never reproduce.

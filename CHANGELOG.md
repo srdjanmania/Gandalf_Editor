@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.2.0
+
+- `dop-lighting` skill: 10 new deep-dive `references/wdp-*.md` files distilled in our own words
+  from the user's Wandering DP members material (Patrick O'Sullivan), all read in full:
+  67 members-only lessons (~269k words: The Roadmap #1-#47, Basics and Classics scenario
+  lessons, vehicle scene) and 142 Visual Companion PDFs (~329k words of job breakdowns).
+  Files: scene scenarios (BOVO with plots), Roadmap foundations, light tools, set workflow and
+  career, and six breakdown files with episode indexes.
+- SKILL.md: new "Build order and control" method section, on-set index rows and reference
+  rows for the new files, third archive documented.
+- `search_transcripts.py`: third optional archive (`DOP_WDP_DIR`) and `--source wdp`.
+- DOP agent and source-channels.md point to the new material.
+
 ## 1.1.0
 
 - Editor: new "House editing style (showcase with presenter)" section, taken from an analysis

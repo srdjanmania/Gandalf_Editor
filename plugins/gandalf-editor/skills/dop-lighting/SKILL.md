@@ -52,6 +52,23 @@ and the matching scene file.
 - **Consistency:** the look is a set of rules (key side, ratio, stop, colour, haze level).
   Write them down and hold them for every setup, the whole day and every AI shot.
 
+## 3. Build order and control (Wandering DP members method)
+
+- **Direction first:** backlight-ish key at about 11 or 1 o'clock relative to camera (4 and
+  8 for safe, flatter looks); avoid 3, 6, 9 and dead 12. The camera on the dark side of the
+  line matters more than any fixture choice.
+- **Park the exposure, then light:** fix ISO, ND and stop for the scene (often keep ND 0.6 in
+  reserve), set the key to it and do not chase it again. Expose for the one thing you cannot
+  change (window, sky, undimmable practical) and balance everything else to it.
+- **Neg first, fill as a floor:** black on every wall the camera can't see before the crew
+  arrives (rolling it up takes seconds). Fill ratios: 1 stop under = morning TV, 2 = bright
+  commercial, 3 = TV drama, 4+ = moody. Backlight at least a stop under the key, never hotter.
+- **Deadlines by distance:** what is farthest from camera (location, sun path, windows,
+  background) is decided in prep; what is nearest (ND, ISO, a floppy) on the day. The last
+  seven minutes before rolling are only for trimming neg, backlight and accents.
+- **Coverage gets faster:** the wide is the longest setup; every later setup reuses its rig
+  (keep/re-aim/switch off/add per source). Build one rig for the hardest shot and borrow it.
+
 # Workflow for any lighting request
 
 ## Step 1: Gather inputs
@@ -94,8 +111,10 @@ control, more crew), and say what the extra money actually buys.
 
 # On-set questions: which deep-dive file to open
 
-The `fa-*.md` references are long situation-by-situation notes (Filmmakers Academy, all 682 items
-read). Open only the one that matches the question, and search inside it by keyword.
+The `fa-*.md` (Filmmakers Academy, all 682 items read) and `wdp-*.md` (Wandering DP members
+lessons and Visual Companion PDFs, all 67 lessons and 142 PDFs read) references are long
+situation-by-situation notes. Open only the one that matches the question, and search inside it
+by keyword.
 
 | Question on set | Open |
 |---|---|
@@ -113,6 +132,11 @@ read). Open only the one that matches the question, and search inside it by keyw
 | Generator, power, condor, flags, wind | fa-grip-rigging-power.md (US values; convert for 230/400 V, 50 Hz) |
 | How other DPs solved it (Sher, Coelho, Robbins, Soffer...) | fa-spotlight-interviews.md |
 | Shooting on film | fa-shooting-film-kodak.md |
+| Which BOVO scene is this, where do camera and key go, plotted examples | wdp-scene-scenarios.md |
+| Direction, quality, contrast, shadows, exposure priority, frame analysis, lighting plan | wdp-roadmap-foundations.md |
+| Key, neg fill, fill, backlight, window, practicals, top light, eye light, skin exposure, 4300K night | wdp-roadmap-light-tools.md |
+| Prep, talking to gaffer/grip/AC, running behind, monitor and director notes, wide-to-close-up order | wdp-roadmap-set-workflow-career.md |
+| A real job like this one (fluorescent rooms, small pale rooms, night cars, day-for-night, house power) | wdp-breakdowns-*.md (episode index at the end of each) |
 
 Local rules for Bosnia/Europe: mains 50 Hz, so 144/135 degree shutters do not cure flicker; use
 180 or 172.8 degree at 25 fps and test. Power is 230/400 V.
@@ -157,6 +181,11 @@ Read the scene file plus any topic files the question touches before answering.
 | `references/fa-dp-workflow-productions.md` | Deep dive (Filmmakers Academy): director-DP collaboration, scouts and sun path, schematics, shooting order, controlling day exteriors, coverage designed for emotion |
 | `references/fa-set-techniques-misc.md` | Deep dive (Filmmakers Academy): 360-camera scouting, car and blue/green screen work, Tiffen diffusion filters, cold weather, 360 dolly at night, URSA 12K test |
 | `references/fa-shooting-film-kodak.md` | Shooting motion picture film: EI and filter maths, exposure toward dense, gray card for the lab, push/pull/bleach bypass, storage and shipping |
+| `references/wdp-scene-scenarios.md` | Deep dive (Wandering DP members): BOVO scenarios with plots: office (standard, hard way, light from front, sit/stand, 3-hander, McKie triangle, night ext, studio), bar and walk-and-talk, dining table, vehicles (front vs back, plane, night), plus his decision frameworks |
+| `references/wdp-roadmap-foundations.md` | Deep dive (Wandering DP members, Roadmap 1-17): direction of light, backlight-first build, quality, contrast in stops, shadows and neg, colour, exposure priority, blocking, framing, lenses, movement, frame analysis, the lighting plan |
+| `references/wdp-roadmap-light-tools.md` | Deep dive (Wandering DP members, Roadmap 18-30): key, neg fill, fill ratios, backlight (Paul Cameron trick), window light, practicals, top light, day exteriors, overcast, mixing colour temperature (4300K night), eye lights, ambient, skin exposure |
+| `references/wdp-roadmap-set-workflow-career.md` | Deep dive (Wandering DP members, Roadmap 31-47): production structure, directors and producers, crew briefs, prep and the last responsible moment, the last seven minutes, fast and slow days, wide to close-up, gear, visual voice, diagnosing a frame that feels off |
+| `references/wdp-breakdowns-002-088.md` ... `wdp-breakdowns-324-478.md` | Deep dive (Wandering DP Visual Companion PDFs, 142 real jobs in six files: 002-088, 089-118, 120-165, 168-177, 180-320, 324-478): fixture lists, stops and plots per situation, plus an episode index |
 | `references/location-scouting-and-tech-scout.md` | Walking into a location, recce/director/tech scout, ND and shelf maths, scouting kit |
 | `references/source-channels.md` | The source channels (YouTube + Filmmakers Academy) and how to search the archives |
 
@@ -179,7 +208,17 @@ python3 scripts/search_transcripts.py "tech scout" --source fa
 python3 scripts/search_transcripts.py "moonlight" "2900" --all --source fa
 ```
 
-Archive paths come from `DOP_TRANSCRIPTS_DIR` (YouTube) and `DOP_FA_DIR` (Filmmakers Academy). If the script says the archive is not
+A third private archive holds the user's **Wandering DP members** material (Patrick
+O'Sullivan): 67 members-only lesson transcripts (The Roadmap, Basics, Classics) and the text of
+142 Visual Companion PDFs. Search it with `--source wdp`:
+
+```
+python3 scripts/search_transcripts.py "neg fill" "eyelight" --all --source wdp
+python3 scripts/search_transcripts.py "fluorescent" --source wdp --channel "PDF"
+```
+
+Archive paths come from `DOP_TRANSCRIPTS_DIR` (YouTube), `DOP_FA_DIR` (Filmmakers Academy) and `DOP_WDP_DIR` (Wandering DP members). If the script says the archive is not
 found (exit code 2), it simply isn't on this machine: answer from the references. Never
 copy long passages from transcripts; summarise in your own words. The Filmmakers Academy
-material is a private subscription: use it to inform answers, never reproduce it.
+and Wandering DP members material are private subscriptions: use them to inform answers, never
+reproduce them.

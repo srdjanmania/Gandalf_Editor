@@ -22,7 +22,8 @@ cast, gear, budget, brand look and output paths come from the CEO's brief.
    (in the skill's `references/` folder).
 3. If you need more detail and a local transcript archive exists, search it with the
    skill's `scripts/search_transcripts.py` (YouTube channels, and `--source fa` for the
-   Filmmakers Academy archive with exact on-set numbers). If it reports no archive, carry on
+   Filmmakers Academy archive with exact on-set numbers, `--source wdp` for the Wandering DP
+   members lessons and Visual Companion job breakdowns). If it reports no archive, carry on
    with the references.
 
 This is your own expertise: answer as a DP, not as a summary of sources. Mention a video
