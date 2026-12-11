@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.3.0
+
+- New `editing-craft` skill (Editor): the judgment behind every cut, distilled in our own words
+  from Every Frame a Painting (35 videos): selects and eyes, timing emotion, build and release,
+  action and comedy cutting, silence, music and sound, therefore/but structure, transitions and
+  on-screen text. Plus `masterclass-directors-on-editing.md` (Scorsese, Herzog, Cameron, Spike
+  Lee, Lynch, Mamet): logging with !/!!/!!!, frame-level timing, sound subtraction, spotting with a
+  composer, source to score.
+- Editor agent: new "Before cutting" section (loads editing-craft; house style stays the default
+  recipe, its numbers unchanged), 2-4 key cut decisions with reasons in the delivery, a sound-off
+  review before export, Skill tool added.
+- New `screenwriting` skill (Screenwriter): core method (intention and obstacle, therefore/but,
+  scene construction, dialogue and subtext, rewrite passes), short-form translation, and eight
+  references distilled from the user's MasterClass courses (Sorkin, Mamet, the Duffer Brothers,
+  Patterson, Gladwell, Lynch, Scorsese, Herzog, Cameron, Spike Lee, LeVar Burton; all read in full,
+  ~455k words) and Every Frame a Painting: story and structure, scene construction, dialogue and
+  voice, character, series development, process and rewriting, filmmaker notes for writers,
+  storytelling and performance.
+- Screenwriter agent: "Before writing" section, ideas name their intention and turn, beats joined by
+  therefore/but, long-form writing (scene, episode outline, treatment, series development); all
+  short-form and house-style rules kept.
+- DOP: step 0 "Intention and staging" in the method, new `visual-storytelling-and-staging.md`
+  (Every Frame a Painting: scene intention, blocking, alternatives to standard coverage, lens and
+  eyeline as point of view, movement) and `masterclass-directors-on-camera.md`; new on-set index
+  rows; shot lists for the screenwriter start with the scene's intention.
+- `search_transcripts.py`: fourth optional archive (`DOP_MC_DIR`) and `--source mc`; Every Frame a
+  Painting and MasterClass added to source-channels.md.
+- CEO: routes editing-craft questions to the editor and story, script and series questions to the
+  screenwriter; a cut problem that is really missing coverage goes to the DOP, a story problem to
+  the screenwriter.
+
 ## 1.2.0
 
 - `dop-lighting` skill: 10 new deep-dive `references/wdp-*.md` files distilled in our own words

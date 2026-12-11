@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Search a local archive of cinematography video transcripts.
+"""Search a local archive of cinematography and filmmaking transcripts.
 
 The archive is optional and private to the user; it is NOT part of this plugin.
 Layout: one folder per channel ("<Channel> - transkripti/"), one .txt per video.
@@ -16,6 +16,10 @@ Archives (either or both may exist):
   default ~/Desktop/12 Beba/08_Cinematography_Sile
   ("Wandering DP YT/" members-only lesson transcripts, same header as YouTube;
   "Wandering DP PDF/_txt/" text extracted from the Visual Companion PDFs, title = file name)
+- MasterClass courses (private subscription; screenwriting, writing and filmmaking): env var
+  DOP_MC_DIR, default ~/Desktop/12 Beba/07_Podcast_Transkripti/MasterClass
+  ("MasterClass - transkripti/*.txt": title line, "MasterClass · lang · srt" line,
+  "(local file: ...)" line, then text)
 
 Examples:
   search_transcripts.py "negative fill"
@@ -24,6 +28,8 @@ Examples:
   search_transcripts.py "window" --titles-only
   search_transcripts.py "negative fill" --source fa
   search_transcripts.py "neg fill" "eyelight" --all --source wdp
+  search_transcripts.py "intention" "obstacle" --all --source mc
+  search_transcripts.py "writers room" --source mc --channel "Duffer"
 
 Exit code 0 with results, 1 with no matches, 2 if the archive is not available.
 """
@@ -37,6 +43,8 @@ from pathlib import Path
 DEFAULT_DIR = "~/Desktop/12 Beba/07_Podcast_Transkripti/YouTube"
 DEFAULT_FA_DIR = "~/Desktop/12 Beba/07_Podcast_Transkripti/Filmmakers Academy"
 DEFAULT_WDP_DIR = "~/Desktop/12 Beba/08_Cinematography_Sile"
+DEFAULT_MC_DIR = "~/Desktop/12 Beba/07_Podcast_Transkripti/MasterClass"
+MC_SUBDIR = "MasterClass - transkripti"
 WDP_SUBDIRS = (("Wandering DP YT", "WDP members lesson"), ("Wandering DP PDF/_txt", "WDP Visual Companion PDF"))
 SKIP_DIRS = {"_vtt", "_skripte", "00_Bilješke", "03_Titlovi_VTT_sa_vremenom",
              "04_PDF_lekcije_sa_frejmovima", "05_Dijagrami_rasvjete_i_slike",
@@ -52,6 +60,9 @@ def archive_dirs():
     out = [(r, kind) for r, kind in ((yt, "yt"), (fa, "fa")) if r.is_dir()]
     if any((wdp / sub).is_dir() for sub, _ in WDP_SUBDIRS):
         out.append((wdp, "wdp"))
+    mc = Path(os.path.expanduser(os.environ.get("DOP_MC_DIR", DEFAULT_MC_DIR)))
+    if (mc / MC_SUBDIR).is_dir():
+        out.append((mc, "mc"))
     return out
 
 
@@ -66,6 +77,13 @@ def iter_files(roots, channel_filter, source):
                     continue
                 for f in sorted(d.glob("*.txt")):
                     yield label, f
+            continue
+        if kind == "mc":
+            # --channel matches the course title here (e.g. "Sorkin", "Duffer"), label "MasterClass"
+            for f in sorted((root / MC_SUBDIR).glob("*.txt")):
+                if channel_filter and channel_filter.lower() not in ("masterclass " + f.stem).lower():
+                    continue
+                yield "MasterClass", f
             continue
         for sub in sorted(root.iterdir()):
             if not sub.is_dir() or sub.name in SKIP_DIRS or sub.name.startswith("."):
@@ -118,14 +136,15 @@ def main() -> int:
     p.add_argument("--snippets", type=int, default=2, help="snippets per video (default 2)")
     p.add_argument("--width", type=int, default=160, help="characters of context each side (default 160)")
     p.add_argument("--titles-only", action="store_true", help="match against titles only")
-    p.add_argument("--source", choices=["yt", "fa", "wdp"],
-                   help="only YouTube (yt), Filmmakers Academy (fa) or Wandering DP members material (wdp)")
+    p.add_argument("--source", choices=["yt", "fa", "wdp", "mc"],
+                   help="only YouTube (yt), Filmmakers Academy (fa), Wandering DP members material (wdp) "
+                        "or MasterClass courses (mc)")
     args = p.parse_args()
 
     roots = archive_dirs()
     if not roots:
         print(
-            "No transcript archive found (checked DOP_TRANSCRIPTS_DIR, DOP_FA_DIR and DOP_WDP_DIR).\n"
+            "No transcript archive found (checked DOP_TRANSCRIPTS_DIR, DOP_FA_DIR, DOP_WDP_DIR and DOP_MC_DIR).\n"
             "This archive is optional and only exists on the plugin author's machine.\n"
             "Set DOP_TRANSCRIPTS_DIR to point to your own archive, or rely on the\n"
             "distilled reference files in the dop-lighting skill's references/ folder.",
@@ -142,6 +161,11 @@ def main() -> int:
             continue
         if channel == "WDP Visual Companion PDF":
             title, meta, url, body = f.stem, channel, "", text
+        elif channel == "MasterClass":
+            lines = text.split("\n", 3)
+            title = lines[0].strip()
+            meta = lines[1].strip() if len(lines) > 1 else channel
+            url, body = "", lines[3] if len(lines) > 3 else ""
         else:
             title, meta, url, body = parse_header(text)
         haystack = title if args.titles_only else title + "\n" + body

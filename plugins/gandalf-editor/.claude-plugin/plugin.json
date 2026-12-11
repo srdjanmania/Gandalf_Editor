@@ -1,8 +1,8 @@
 {
   "name": "gandalf-editor",
   "displayName": "Gandalf Editor",
-  "version": "1.2.0",
-  "description": "Short-form video team: a CEO skill coordinates eight specialist subagents (intake, investigator, analyst, screenwriter, DOP, editor, QA controller, copywriter). Includes a dop-lighting skill with distilled lighting and cinematography knowledge, plus search over private YouTube, Filmmakers Academy and Wandering DP members archives. Business context comes from your project instructions.",
+  "version": "1.3.0",
+  "description": "Short-form video team: a CEO skill coordinates eight specialist subagents (intake, investigator, analyst, screenwriter, DOP, editor, QA controller, copywriter). Skills: dop-lighting (lighting, cinematography, staging and camera placement for the DOP), editing-craft (the editor's cutting judgment: rhythm, emotion, sound, structure) and screenwriting (story, scene, dialogue, character and series development for the screenwriter). Distilled from cinematography YouTube channels including Every Frame a Painting, Filmmakers Academy, Wandering DP members material and MasterClass courses, with search over the private archives. Business context comes from your project instructions.",
   "author": {
     "name": "Srdjan Sipka"
   },
@@ -14,7 +14,9 @@
     "short-form",
     "multi-agent",
     "cinematography",
-    "lighting"
+    "lighting",
+    "editing",
+    "screenwriting"
   ],
   "agents": [
     "./agents/intake/AGENT.md",

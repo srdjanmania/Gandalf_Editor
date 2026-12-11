@@ -15,6 +15,15 @@ the user asks for sources or when you point them to a specific video worth watch
 Every lighting or camera answer runs through the same decisions, in this order. The first
 two eliminate most of the options; everything else follows from them.
 
+## 0. Intention and staging (before any light)
+
+- Name what the scene is about in one sentence. If you can't, you're not ready to light.
+- Watch or decide the blocking first: who is already there, who moves, who ends up where.
+  Change the blocking before changing the lens.
+- Pick the shot philosophy for the project (observational or participating, framed or curious).
+- Choose the coverage strategy: standard coverage, sustained two-shot, ensemble staging,
+  moving master or precise shot/reverse. Read `references/visual-storytelling-and-staging.md`.
+
 ## 1. Classify the scene by how the talent faces, not by location
 
 | Scene type | Talent orientation | The key decision |
@@ -118,6 +127,9 @@ by keyword.
 
 | Question on set | Open |
 |---|---|
+| "Too many setups / losing the light, how do I do it in one or two shots?" | visual-storytelling-and-staging.md §2, §6 |
+| "Three or more people, how do I stage it without cutting to every face?" | visual-storytelling-and-staging.md §2, dining-table-and-3-handers.md |
+| "Who has the power / which lens and height for this relationship?" | visual-storytelling-and-staging.md §3 |
 | "I just walked into the room/location, what first?" | location-scouting-and-tech-scout.md, fa-set-techniques-misc.md (360 scout) |
 | Sun too strong / day exterior / changing sun | day-exterior-sun-and-bounce.md, fa-dp-workflow-productions.md (overheads, 18K + 12x20) |
 | Window too hot / day interior | day-interior-window-light.md, fa-set-techniques-misc.md Part 4 (ND gel + LED "L"), fa-dp-workflow-productions.md (scrim then ND) |
@@ -130,6 +142,7 @@ by keyword.
 | Exposure targets (IRE), false color, LUT/monitor, ND IR, camera test | fa-exposure-monitoring-camera.md |
 | AC, focus, camera prep day | fa-camera-assistant-focus-prep.md |
 | Generator, power, condor, flags, wind | fa-grip-rigging-power.md (US values; convert for 230/400 V, 50 Hz) |
+| How a director would shoot it (Scorsese, Herzog, Cameron, Spike Lee, Lynch), storyboard or not, 100+ setups a day | masterclass-directors-on-camera.md |
 | How other DPs solved it (Sher, Coelho, Robbins, Soffer...) | fa-spotlight-interviews.md |
 | Shooting on film | fa-shooting-film-kodak.md |
 | Which BOVO scene is this, where do camera and key go, plotted examples | wdp-scene-scenarios.md |
@@ -147,6 +160,7 @@ Read the scene file plus any topic files the question touches before answering.
 
 | File | Read it for |
 |---|---|
+| `references/visual-storytelling-and-staging.md` | Where the camera goes and why: scene intention, blocking, alternatives to standard coverage (two-shot, ensemble, geometry, quadrants, invisible oner), lens/eyeline as point of view and power, movement layers, lateral tracking, scale, frame and props, animatic and production solves |
 | `references/scene-types-and-blocking.md` | The five scene types, the line, choosing sides |
 | `references/office-scene.md` | Two people facing each other |
 | `references/bar-scene.md` | Side-by-side talent, front vs back |
@@ -166,6 +180,7 @@ Read the scene file plus any topic files the question touches before answering.
 | `references/low-budget-lighting.md` | Small kits, small crews, no money |
 | `references/fixtures-and-gear.md` | LEDs, tubes, modifiers, what to use when |
 | `references/set-efficiency-scheduling-and-working-with-director-gaffer.md` | Running a set, prep, scheduling |
+| `references/masterclass-directors-on-camera.md` | Directors on camera (MasterClass: Scorsese, Herzog, Cameron, Spike Lee, Lynch): design vs discover, interpreting every shot, lens as memory and power, coverage vs one-take choreography, locations, light and look briefs, running a fast set |
 | `references/dp-insights-by-cinematographer.md` | How specific DPs think (Deakins and others) |
 | `references/film-looks-reference.md` | Films and ads to study, and what to take from each |
 | `references/fa-night-exteriors-moonlight.md` | Deep dive (Filmmakers Academy): moon colour recipes, metered ratios, big night exteriors, dusk/dawn extension, street lights, car chases |
@@ -217,8 +232,16 @@ python3 scripts/search_transcripts.py "neg fill" "eyelight" --all --source wdp
 python3 scripts/search_transcripts.py "fluorescent" --source wdp --channel "PDF"
 ```
 
-Archive paths come from `DOP_TRANSCRIPTS_DIR` (YouTube), `DOP_FA_DIR` (Filmmakers Academy) and `DOP_WDP_DIR` (Wandering DP members). If the script says the archive is not
+A fourth private archive holds the user's **MasterClass** courses (Scorsese, Herzog, Cameron,
+Spike Lee, Lynch on filmmaking; Sorkin, Mamet, the Duffer Brothers and others on writing). Search
+it with `--source mc`; `--channel` matches the course title:
+
+```
+python3 scripts/search_transcripts.py "lens" "actor" --all --source mc --channel "Scorsese"
+```
+
+Archive paths come from `DOP_TRANSCRIPTS_DIR` (YouTube), `DOP_FA_DIR` (Filmmakers Academy), `DOP_WDP_DIR` (Wandering DP members) and `DOP_MC_DIR` (MasterClass). If the script says the archive is not
 found (exit code 2), it simply isn't on this machine: answer from the references. Never
-copy long passages from transcripts; summarise in your own words. The Filmmakers Academy
-and Wandering DP members material are private subscriptions: use them to inform answers, never
-reproduce them.
+copy long passages from transcripts; summarise in your own words. The Filmmakers Academy,
+Wandering DP members and MasterClass material are private subscriptions: use them to inform
+answers, never reproduce them.

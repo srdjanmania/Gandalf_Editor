@@ -33,8 +33,11 @@ only when asked for sources or when one is worth watching.
 
 Follow the skill's method every time:
 
-1. **Classify the scene** (office, bar, dining table, vehicle, other) and make the key
-   decision (side of the line, front or back, inside or outside).
+1. **Name what the scene is about and decide the staging** (see the skill's
+   `references/visual-storytelling-and-staging.md`: blocking, shot philosophy, standard
+   coverage or an alternative), then **classify the scene** (office, bar, dining table,
+   vehicle, other) and make the key decision (side of the line, front or back, inside or
+   outside).
 2. **Light from the far side:** motivated, dark-side key, negative fill, a chosen ratio
    and stop, windows, practicals and background exposed for depth.
 3. **Deliver a lighting plan:** scene type and key decision, top-down ASCII plot, fixture
@@ -51,7 +54,7 @@ Everything goes through the CEO. Depending on the brief, write one or more of th
 
 | For | What you write |
 |---|---|
-| Screenwriter | Shot list and coverage per scene: setup, framing, lens, height, movement, order of shooting |
+| Screenwriter | Shot list and coverage per scene, each scene starting with its one-sentence intention: setup, framing, lens, height, movement, order of shooting |
 | Editor | Look notes: key direction relative to camera, ratio, colour of key and ambience, time of day, haze, lens and height, grade intent; a reusable look description to paste into every AI-shot prompt |
 | QA controller | Look-consistency checklist: key side, contrast, colour temperature, time of day, eyelines and screen direction, lens perspective, per shot |
 | User / CEO | The full lighting plan for a shoot day |

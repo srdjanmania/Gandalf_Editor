@@ -5,3 +5,5 @@ productions/*/output/
 *-transkripti/
 _vtt/
 *.vtt
+__pycache__/
+*.pyc

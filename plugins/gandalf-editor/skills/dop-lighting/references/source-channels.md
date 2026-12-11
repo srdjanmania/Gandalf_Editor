@@ -1,7 +1,7 @@
 # Source channels
 
-The references in this skill are distilled, in our own words, from about 1,470 YouTube
-videos (roughly 3.5 million words of transcript) across eight channels. The transcripts
+The references in this skill are distilled, in our own words, from about 1,505 YouTube
+videos (roughly 3.55 million words of transcript) across nine channels. The transcripts
 themselves are not part of this plugin; they are third-party content. This file says what
 each channel is good for and how to search the private local archive when it exists.
 
@@ -16,6 +16,7 @@ each channel is good for and how to search the private local archive when it exi
 | **Film Roundtable** | 52 | Long moderated conversations with DPs, directors, designers and producers | How top DPs (e.g. Prieto, Cronenweth, Messerschmidt, Papamichael, Wolski, Kuras, Walker) collaborate, prep and make choices | Very long (often 1–2 hours); some panels are about directing or producing, not camera |
 | **LiteGear** | 14 | Interviews with DPs and gaffers on big series and features, plus product how-tos | How large productions rig soft LED sources and control them (Mindhunter, Servant, Euphoria, The Mandalorian, Ford v Ferrari) | Several product launch/how-to videos |
 | **Rob Ellis** | 76 | Compact, practical lighting tutorials with small kits | Cinematic interiors with 1–3 lights, practicals, RGB bulbs, low-budget tricks | Smaller scale; ideal for low-budget variants |
+| **Every Frame a Painting** (Tony Zhou, Taylor Ramos) | 35 | Video essays on film form: staging, camera placement, editing, sound, action and comedy | Why a scene works, alternatives to standard coverage, editing rhythm and emotion; feeds `visual-storytelling-and-staging.md` and the `editing-craft` skill | Not technical lighting, few numbers |
 | **Aputure** | 424 | Tutorials, "Cinematography 101" lessons, panels and lighting breakdowns, plus many product videos | Concept tutorials (upstage lighting, contrast ratios, book light, car interiors at night, golden hour), panel talks with gaffers and DPs | Many videos are product launches and promos ("Introduces…"); those were ignored |
 
 ## Filmmakers Academy (private subscription)
@@ -39,6 +40,8 @@ captions with timecodes in `03_Titlovi_VTT_sa_vremenom/`. Distilled chapters (Se
 - DP insights and film looks lean on **In Depth Cine**, **Cooke Optics**, **Film
   Roundtable**, **LiteGear** interviews and Wandering DP's film breakdowns.
 - Gear files describe practical use from tutorials and gaffer interviews, not marketing.
+- Staging and camera placement (`visual-storytelling-and-staging.md`) and the editor's
+  `editing-craft` skill lean on **Every Frame a Painting**.
 
 ## Searching the local archive
 
@@ -58,6 +61,7 @@ python3 scripts/search_transcripts.py "negative fill"              # any term, r
 python3 scripts/search_transcripts.py "car" "night" --all          # every term must appear
 python3 scripts/search_transcripts.py moonlight --channel "Wandering DP" --limit 5
 python3 scripts/search_transcripts.py "Deakins" --titles-only      # match titles only
+python3 scripts/search_transcripts.py "two-shot" --channel "Every Frame"  # film form, staging, editing
 python3 scripts/search_transcripts.py "book light" --snippets 4 --width 300
 python3 scripts/search_transcripts.py "tech scout" --source fa          # Filmmakers Academy only
 python3 scripts/search_transcripts.py "practicals" --source wdp         # Wandering DP members only
@@ -83,3 +87,13 @@ and distilled into the `wdp-*.md` references. Default location
 `~/Desktop/12 Beba/08_Cinematography_Sile/` (`Wandering DP YT/` transcripts with the usual
 header, `Wandering DP PDF/_txt/` PDF text, title = file name), override with `DOP_WDP_DIR`.
 Search with `--source wdp`. Private material: summarise, never reproduce.
+
+## MasterClass (private subscription)
+
+| Source | Size | What it is | Best for | Watch out for |
+|---|---|---|---|---|
+| **MasterClass** | 12 courses, ~455k words | Scorsese, Herzog, Cameron, Spike Lee (filmmaking), Lynch (creativity and film), Sorkin, Mamet, the Duffer Brothers, Patterson, Gladwell (writing), LeVar Burton (storytelling, French subtitles) | Directors on camera, staging, set and actors (`masterclass-directors-on-camera.md`); writing craft for the screenwriter (`screenwriting` skill) | Auto-joined subtitles: no speaker names, lines run together. Paid subscription: summarise, never reproduce |
+
+Default location `~/Desktop/12 Beba/07_Podcast_Transkripti/MasterClass/` (`MasterClass -
+transkripti/*.txt`: title line, "MasterClass · lang · srt" line, local-file line, then text),
+override with `DOP_MC_DIR`. Search with `--source mc`; `--channel` matches the course title.
